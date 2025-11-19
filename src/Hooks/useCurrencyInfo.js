@@ -17,7 +17,7 @@ function useCurrencyInfo(currency) {
   const [data, setData] = useState({});
 
   useEffect(() => {
-    fetch(`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2025-07-04/v1/currencies/${currency}.json`)
+    fetch(`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2025-11-15/v1/currencies/${currency}.json`)
       .then((res) => res.json()) // ✅ return the parsed JSON
       .then((res) => setData(res[currency])) // ✅ extract the inner currency object
       .catch((err) => console.error("Error fetching currency data:", err));
